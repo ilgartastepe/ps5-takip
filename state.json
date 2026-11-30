@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-11-30T17:30:22.983307+00:00",
+ "last_check": "2026-11-30T17:45:18.074659+00:00",
  "last_heartbeat": "2026-11-30",
  "last_run": {
   "deals": 26,
@@ -26,31 +26,10 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-11-30T17:30:29.194758+00:00"
+  "ts": "2026-11-30T17:45:24.782954+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/click?sdtid=20429604&sdfid=9&sdfib=1&lno=1&trd=Samsung%20SSD%20990%20PRO%20with%20Heatsin&pv=&au=&u3=MuT_KBLXfKk-KtSJ_TpD8TSZ20IO2kDDrTWCb4vlJfa6X5TdyLCwvpZnOiMM3NQNjiXgB9CUQP72LvUIiaWq9HI",
-   "price": 699.99,
-   "store": "Amazon",
-   "title": "Samsung SSD 990 PRO with Heatsink 4TB, NVMe M.2, Up to 7,450MB/s | NVMe Internal Solid State Hard Drive best for PlayStation 5 (PS5 SSD) Console Expansion (MZ-V9P4T0CW) $699.99",
-   "ts": "2026-11-29T17:45:19.300226+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-11-29T17:45:19.303111+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-11-29T17:45:19.303303+00:00"
-  },
   {
    "link": "https://slickdeals.net/click?sdtid=20429604&sdfid=9&sdfib=1&lno=1&trd=Samsung%20SSD%20990%20PRO%20with%20Heatsin&pv=&au=&u3=MghC_h2Zvd0hMFuu-_BcxwVqoIbamh9uyKkKt1LWgPOZbuTggbPJ5BStlZ82POTHmeaH7BJsU4wWr4OVZmqomdM",
    "price": 699.99,
@@ -2045,6 +2024,27 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-11-30T17:30:29.194618+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20429604&sdfid=9&sdfib=1&lno=3&trd=Samsung%20SSD%20990%20PRO%20with%20Heatsin&pv=&au=&u3=MjTVj6tCeAgGy6IzCDXqQUO4BkVriCaOKu--_JQVJqHNs21vYXavglsH-8_OmFSsLE4G3oy0GTrVLxxrV_yr_hg",
+   "price": 699.99,
+   "store": "Amazon",
+   "title": "Samsung SSD 990 PRO with Heatsink 4TB, NVMe M.2, Up to 7,450MB/s | NVMe Internal Solid State Hard Drive best for PlayStation 5 (PS5 SSD) Console Expansion (MZ-V9P4T0CW) $699.99",
+   "ts": "2026-11-30T17:45:24.779974+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-11-30T17:45:24.782639+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-11-30T17:45:24.782844+00:00"
   }
  ],
  "price_limit": 500.0,
