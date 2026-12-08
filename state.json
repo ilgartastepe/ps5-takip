@@ -16,41 +16,20 @@
    "last": ""
   }
  },
- "last_check": "2026-12-08T14:15:17.677814+00:00",
+ "last_check": "2026-12-08T14:30:23.325053+00:00",
  "last_heartbeat": "2026-12-08",
  "last_run": {
-  "deals": 16,
+  "deals": 15,
   "sent": 0,
   "sources": {
    "9to5Toys": "ok",
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-08T14:15:24.822728+00:00"
+  "ts": "2026-12-08T14:30:30.195660+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-   "price": 1299.99,
-   "store": "?",
-   "title": "Sony PlayStation 5 Slim Digital Console with GTA6 & Accessories Kit $1299.99",
-   "ts": "2026-12-07T14:30:28.509462+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-12-07T14:30:28.512604+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-12-07T14:30:28.512864+00:00"
-  },
   {
    "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
    "price": 1299.99,
@@ -2738,6 +2717,41 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-08T14:15:24.822586+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "price": 1299.99,
+   "store": "?",
+   "title": "Sony PlayStation 5 Slim Digital Console with GTA6 & Accessories Kit $1299.99",
+   "ts": "2026-12-08T14:30:30.192351+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20493870&sdfid=30&sdfib=1&lno=2&trd=https%20www%20amazon%20com%20clp%20B0FRGM%20&pv=&au=&u3=M-zV_KeHhzcSunmfG1zlgrpMSN9yiAhQshAfYm-Offwk9gyWoRPVH1QPJVQg5hqa-roGgs6yMEk5x9_COhOu0VwfWfhh4pBbVmRXHOhGHtuYuPYbqBdNOasPjIUARjoF7xCZOPDxgIIzg8dHzqD7ij1VYa5wozzplMuUvy2jFUIwvZOmcsHwVy8KEYIIT3EQbEXsJ-3ZeR3_M7BZAuB9jU5CUytOP95FAfAQ-9JNsC8_in2BDNWI8yIkzWry9phN16Wc6dLA1ijJt0OlCR7-58VGPLWqyF78jS63WEg2wrWklhG1yzTfg5T5GWtO5gSv09aeJv_YbEm4eEK6rEL-7H936VkoEsJn3RKtzljlSs6rZDfps_Mw-MBAfpJ9Bjm76E-xpyxYu6P1L_RQPjjvCKRGyZdXY4QO_F1gQM4_yG7nyAjqoBftF0A3j0h8IcH3qOcgSr5UcckJfhWZRg5y1D05dSaICuUiJg0qIpEWZtWrFtbIaM1DX9aLfv1WwgDCa2z-K3Jp0gqo5gkg0lqs30FvhhuYsGcZlc3Bf5ETKLa9vWF7wxytvha7iQyZd4-24TtwNJfNo49waTsK-gXFTtE3zWyyO1cgVkA6rtwtUG8cjLoExtAPzKiTHaED",
+   "price": 599.0,
+   "store": "Amazon",
+   "title": "PlayStation®5 Digital Edition – 825GB $599",
+   "ts": "2026-12-08T14:30:30.193550+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20492724&sdfid=9&lno=2&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M33b5pt7eM1Cjq7tBDEyTQ2Ppxkz9CGcnMoTA5KNBGo_HMC-V8kzJAeD2f1Bcz7QPhwQ0ISwiT41G0Gi-3kSEALESqw7ebaqUA6RgDOQPlltzRB9__Hz6RQ0jC5Qm7NL9ICPB9Ti0yIyHmYmAGU",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "[Brand New] 825GB PlayStation 5 Digital Edition Console - $599 @ PlayStation Store",
+   "ts": "2026-12-08T14:30:30.193887+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-08T14:30:30.195320+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-08T14:30:30.195538+00:00"
   }
  ],
  "price_limit": 500.0,
