@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-12-08T08:30:20.078098+00:00",
+ "last_check": "2026-12-08T08:45:17.778211+00:00",
  "last_heartbeat": "2026-12-07",
  "last_run": {
   "deals": 18,
@@ -26,31 +26,10 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-08T08:30:23.663729+00:00"
+  "ts": "2026-12-08T08:45:21.460081+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-   "price": 1299.99,
-   "store": "?",
-   "title": "Sony PlayStation 5 Slim Digital Console with GTA6 & Accessories Kit $1299.99",
-   "ts": "2026-12-07T08:30:24.827771+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-12-07T08:30:24.830923+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-12-07T08:30:24.831184+00:00"
-  },
   {
    "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
    "price": 1299.99,
@@ -2437,6 +2416,41 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-08T08:30:23.663563+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/f/20488638-sony-playstation-5-slim-digital-console-with-gta6-accessories-kit-1299-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "price": 1299.99,
+   "store": "?",
+   "title": "Sony PlayStation 5 Slim Digital Console with GTA6 & Accessories Kit $1299.99",
+   "ts": "2026-12-08T08:45:21.456509+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20493870&sdfid=30&sdfib=1&lno=2&trd=https%20www%20amazon%20com%20clp%20B0FRGM%20&pv=&au=&u3=MxvkwvrBqHNePWRGogGqyroTJ-VcHB7vPByyMExjP22me1Sx6-Dfa3icAKfdYNnb_wZxhRut1NTnCLkHCrp5p-Mo77K5vHoITS1bjzARNi6tGJb-pphs1Gnovb4YeNBaWWsYsq1zywHihq_Cmxe0AVnGcTpJPnDL7P3TAN7n1McHnueMLoSfrVAT6jTTav2usbY4divIQ-bapS2fh2Lqz9EDiZJPFJSVM76LM4e1SxWSEJH-tNJJcXODcP8XVFNaRSQaW_s4m2oli8MOfIk5FvU13oSOdueMPgdlP-WwJWh57mIfVr5mKPyIEhL2HKLfk4q7-m6qJTUJOmx864rgnngFPYAeN_7NGPfdjmm1TzfB_vTizqCiBTVlqODTC81sgMpy2Gl0Tkl3rviEpJGrtnZlRa1GjJlMbWKr6AOKSYmGx2SYGfB09LYjteCohwbK1364tMd4i0DbmdL8bMxsfKQCrHtK-nVfLsca03ZVfRw_KME2Hd_o_B30R1zoV1spwolAjyhvcrjQUwjjEDuTqPKNnFkCdjBb9q1l3xEWjZBIWfoU5Dm3WYE5s6NeCr5Pn8NirySz3F1pzsX6JvSM3h2G74m0rKhjf2ZOIhMKGSMg6Ef2O3ImFg7Y-_i0",
+   "price": 599.0,
+   "store": "Amazon",
+   "title": "PlayStation®5 Digital Edition – 825GB $599",
+   "ts": "2026-12-08T08:45:21.457616+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20492724&sdfid=9&lno=2&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M7FD1NIii-5nrafmI4PSaZJsg7fyQ3LsCg9GYqU1rXnNm5dBPpZXjXSt337g72peh2Y3qbhVkG-9IuXlV9kpX1bEKy1ADfjFx0iBVKr0-a_AlAqKVFuOiNWJh8b3jlp8tF97JIwtqwimkK_yps4",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "[Brand New] 825GB PlayStation 5 Digital Edition Console - $599 @ PlayStation Store",
+   "ts": "2026-12-08T08:45:21.457917+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-08T08:45:21.459766+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-08T08:45:21.459970+00:00"
   }
  ],
  "price_limit": 500.0,
