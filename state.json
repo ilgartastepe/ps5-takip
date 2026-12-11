@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-12-11T15:00:26.284680+00:00",
+ "last_check": "2026-12-11T15:15:18.366286+00:00",
  "last_heartbeat": "2026-12-11",
  "last_run": {
   "deals": 23,
@@ -26,7 +26,7 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-11T15:00:32.444069+00:00"
+  "ts": "2026-12-11T15:15:24.357133+00:00"
  },
  "notified": {},
  "observations": [
@@ -2934,6 +2934,34 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-11T15:00:32.443918+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20493870&sdfid=30&sdfib=1&lno=7&trd=https%20www%20amazon%20com%20gp%20product%20&pv=&au=&u3=Mt7NUUoGdfROXOWy1mKXv5RU0Mbo3g5GPiCGbHtN6p6f9nqBQzCQZDVD-fX80BFGvg4n48Ieid9avozjh09n9RdjlJnd-Tdv3E46795TJOKIIbuZhr5-wmlmEiqMys54o_PuewyzXcZDC8hQozo14BRFeZ0gR-he0VaZXVU",
+   "price": 599.0,
+   "store": "Amazon",
+   "title": "PlayStation®5 Digital Edition – 825GB $599",
+   "ts": "2026-12-11T15:15:24.354766+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20492724&sdfid=9&lno=5&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M8at5SSGWwDMZYW1P9QcE0Gv6UK8DbfKU4TI7gpHojrv_24kqW2cXXJQ6u2joSGLHnxvN8eEuzDB4fPX2FrnQThXV_pha4dX_BQrIQJD96fwkmwRryU0bWP_ux94Tuudtt0Eo5bEz1B2wX-kTh4",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "[Brand New] 825GB PlayStation 5 Digital Edition Console - $599 @ PlayStation Store",
+   "ts": "2026-12-11T15:15:24.355071+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-11T15:15:24.356846+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-11T15:15:24.357032+00:00"
   }
  ],
  "price_limit": 500.0,
