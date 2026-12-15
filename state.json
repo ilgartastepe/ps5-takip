@@ -16,48 +16,20 @@
    "last": ""
   }
  },
- "last_check": "2026-12-15T09:15:20.553405+00:00",
+ "last_check": "2026-12-15T09:30:25.741350+00:00",
  "last_heartbeat": "2026-12-14",
  "last_run": {
-  "deals": 23,
+  "deals": 22,
   "sent": 0,
   "sources": {
    "9to5Toys": "ok",
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-15T09:15:23.861184+00:00"
+  "ts": "2026-12-15T09:30:28.333426+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/click?sdtid=20517831&sdfid=30&lno=5&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M_4nssgJhJ78q8rI3R1CDTKbsMp1G1U95-jyCF3VxiY6g-ws0CZNdJdOt4CVhCXOc_32Pr8LcEvaFUj50IIVz_r6HZ1aWhgkUZXmPNRmo4a5HGuBkhT25DG5FAv2UaBd7-u9GloRPbUEsY_QXK8",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
-   "ts": "2026-12-14T09:15:24.492302+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20524557&sdfid=9&lno=3&trd=https%20www%20target%20com%20p%20playstat%20&pv=&au=&u3=M7P_p2oY2pqCSuKdGbQ6G-ikA_RjPr8kbAOtyKwZFX6c8oXWW7uu2-JzE6NdVEcEg-h0LKV0hzpQZMdpQMi-fkBsmpTW-5pwnUDiZaMUbuqvo--aXPBxjBfdOkICoVPL_RXYCLX7rwbTslf9bt5FJA",
-   "price": 599.99,
-   "store": "Target",
-   "title": "Ymmv PlayStation 5 Console - Digital Edition $599.99",
-   "ts": "2026-12-14T09:15:24.494044+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-12-14T09:15:24.496749+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-12-14T09:15:24.497025+00:00"
-  },
   {
    "link": "https://slickdeals.net/click?sdtid=20517831&sdfid=30&lno=5&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M2QyfoyL-_VzVT2YenRTJE9G6ZxwDZYrDzWvtWpbQOq_fCZ1dZ8Tm-c1qNZVQIHcgvdwgUc72vlO3JkXTEtn9ak841PCbAIh9v735pWFRRczQ2xzKMCiETv6AyqJZSX1qL0TmDt8JsPD7JiZTLQ",
    "price": 599.0,
@@ -3130,6 +3102,41 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-15T09:15:23.861079+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20532003&sdfid=30&lno=1&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M2imC6ZdPfTRCDcvd4U0u97HXknU2W3VtV2yIeO_qt6e7T0mm6QmsaQHH2TKjOO0VTNrDKEGERwdA50YJLZ9IJcqTck-BRwowTmx02ZOuwfcjNDGYtuZ9KIQGVu3N8Quw1hQZPBqqVf-wQ1usGg",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
+   "ts": "2026-12-15T09:30:28.327956+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20517831&sdfid=30&lno=11&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M4AMVwGuR9wlszFleXG1JDLua3ejaHAo-pOFxiFKlGnPYuMgLKFKLP9FYw6V1CfsrEp4_28094VpQWtQfJK6GK7P4bLs9ZqeOiMid41_kZfVn1L6AfYauEdMAncqmAXBjhM1_d9d6xC1Gd_w4NA",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
+   "ts": "2026-12-15T09:30:28.329630+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20524557&sdfid=9&lno=9&trd=https%20www%20target%20com%20p%20playstat%20&pv=&au=&u3=M6SKA-jfWHRv5iSMOXizo92HeI4NmwEyDqXZ5pwZrkkbjd7ni4Zg8-LUTNXm8lrIOb86iISVWowgmpk5wvM8VQXocTNnvNvtoz5s8VlT5lKuNoU4a29b-yk_HxQRzqB4bYtkc_jzWSX-N4yfChXE-w",
+   "price": 599.99,
+   "store": "Target",
+   "title": "Ymmv PlayStation 5 Console - Digital Edition $599.99",
+   "ts": "2026-12-15T09:30:28.330615+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-15T09:30:28.333013+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-15T09:30:28.333285+00:00"
   }
  ],
  "price_limit": 500.0,
