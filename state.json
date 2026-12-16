@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-12-16T06:30:21.641813+00:00",
+ "last_check": "2026-12-16T06:45:18.046154+00:00",
  "last_heartbeat": "2026-12-15",
  "last_run": {
   "deals": 18,
@@ -26,7 +26,7 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-16T06:30:25.862348+00:00"
+  "ts": "2026-12-16T06:45:21.171480+00:00"
  },
  "notified": {},
  "observations": [
@@ -3116,6 +3116,34 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-16T06:30:25.862270+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20532003&sdfid=30&lno=1&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M5up1u6ncG1folc74D8qGG4VC5q8br1QzcdNZfiiX5RFyO-bwF0jeXPYq21nNm-3ND1nggNG0dbaShY-MCw23GwoqXX3uDgSEeRf_PTrwaq46wVjTc0jNZUYO-CBKotA-l2nVkb4hF3DvwuM5xY",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
+   "ts": "2026-12-16T06:45:21.169020+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20524557&sdfid=9&lno=9&trd=https%20www%20target%20com%20p%20playstat%20&pv=&au=&u3=MwpAKYDR-oPxwKciCMOLuUiY-hD2mpl4GQFRnwgBcfIstha9kCPA8FyNyzWzUjB3O9BgTAXstYRRzW1hE5M3Wz744ANHda9-UuBlPM2ODc3obmrmqB5mfb4KFf7APMg4m-DXbkaTtaIKNA5dzJw97w",
+   "price": 599.99,
+   "store": "Target",
+   "title": "Ymmv PlayStation 5 Console - Digital Edition $599.99",
+   "ts": "2026-12-16T06:45:21.170055+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-16T06:45:21.171255+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-16T06:45:21.171399+00:00"
   }
  ],
  "price_limit": 500.0,
