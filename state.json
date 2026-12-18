@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-12-18T10:45:21.162844+00:00",
+ "last_check": "2026-12-18T11:00:28.488629+00:00",
  "last_heartbeat": "2026-12-17",
  "last_run": {
   "deals": 15,
@@ -26,59 +26,10 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-18T10:45:25.709423+00:00"
+  "ts": "2026-12-18T11:00:32.962568+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/click?sdtid=20544141&sdfid=9&lno=1&trd=https%20www%20gamestop%20co%20wbr%20m%20cons&pv=&au=&u3=MzcqXBG6d440bEzov6E6mhaDNnuu8pQT7A6VamN2u-6PvfWbLrfhKGM3PEcRvtNLQFbW65k3NChq8ditowc6fCIINSCeyeZQiSnRDaQtB47NfSQ0-p3sfnXQ4CgPTLxZ9xBzw9VIoQliCFhOS8gie1C6a1jpcvgxVGqissphIL4ND_hReJqGVCo",
-   "price": 599.0,
-   "store": "GameStop",
-   "title": "Sony PlayStation 5 Slim Console Digital Edition 825GB SSD $599",
-   "ts": "2026-12-17T11:00:30.991405+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20539311&sdfid=30&sdfib=1&lno=3&trd=https%20www%20amazon%20com%20dp%20B0FRGTYS&pv=&au=&u3=Mmb7hv0ZpogGBeo31-dHV3kbUZVJgIYt_mOMHMkRNhcdmwElOZvjNv2lIRU1_bnGcK1c1MS7KJDm1uinPqNLbxk",
-   "price": 649.0,
-   "store": "Amazon",
-   "title": "Ps 5 1tb disc console $649",
-   "ts": "2026-12-17T11:00:30.992063+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20532003&sdfid=30&lno=4&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M0LLReEWPxfUAMuYVAQPjuOUTp3cFX0z0eP36vQYdu_OXb_XmwOfvXtm0zUCCFLfjxkKhJ1RcDPrXDIBYgZVGKM9_WeYaII180aFVXslG9X_uPjWB3EKTI21XCd105-hJl4MJvRS_hRboW8AcKs",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
-   "ts": "2026-12-17T11:00:30.992362+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20524557&sdfid=9&lno=12&trd=https%20www%20target%20com%20p%20playstat%20&pv=&au=&u3=MyQhTTTmMt69qEs2cfvmuRC9vDwc_KgrYx5bd6dHTI0sZwK3Qj3ZvMfCesuzifelIHZLGrDc-vaNQiD7C29XfuFyG7gQUTuZ0GYNvKIsfwz-kQ0j9cG5buXuwsUlZ5V3HfpNRj8ajkHthDaeXH9uzw",
-   "price": 599.99,
-   "store": "Target",
-   "title": "Ymmv PlayStation 5 Console - Digital Edition $599.99",
-   "ts": "2026-12-17T11:00:30.993682+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20542569&sdfid=30&sdfib=1&lno=2&trd=https%20www%20amazon%20com%20gp%20product%20&pv=&au=&u3=Mk4ZW66m2Za7XBCb-B0Tu2ptM21rDTzg8Ywyk0bQpTCdW_RD_JkaXxmSDOGDVDzDl9esmzuvixjIQ4wyEi1UaaguiGLocS6ZvWr2knI3Xl8GhPDUTjilTPtfQUiUQ95JAw",
-   "price": 649.0,
-   "store": "Amazon",
-   "title": "1TB PlayStation 5 Console Disc Edition - $649 @ Amazon",
-   "ts": "2026-12-17T11:00:30.993997+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-12-17T11:00:30.995055+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-12-17T11:00:30.995253+00:00"
-  },
   {
    "link": "https://slickdeals.net/click?sdtid=20544141&sdfid=9&lno=1&trd=https%20www%20gamestop%20co%20wbr%20m%20cons&pv=&au=&u3=M0Dne0uN6wwaqY4Zrs5Q813wkl5wmAN2jI2uPIrMWN5r1-05EP53f-qofePiKqL2OW5ElbLA_93Aw0_hm_wZRXkBBhCUgPs6WEVhHUFZOa-nBPgMGbCcdU9P2XgDju9fCjUxAJFa941QjOd2o4W6v2phBLik2NBVdPl1REtvUGOaiBVAxBFsi5w",
    "price": 599.0,
@@ -4096,6 +4047,48 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-18T10:45:25.709344+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20544141&sdfid=30&lno=1&trd=https%20www%20gamestop%20co%20wbr%20m%20cons&pv=&au=&u3=MzfiSdgFNjq1cfClUpOuDRH9kSTSeLtM-lNh0N-6TRGboZ2W6BjYXfexk4d7PgzhHAuXKVhfhXMq9bFag41ZQVYUMc34RG2X-WhtnQfT7jGdEE5x0KDTrGXkO61wPZEp0dn1KkYJx1jFxGnklDDN1X4t1Cmaf7I-k3K9ByeKDij891ySXYeaNiU",
+   "price": 599.0,
+   "store": "GameStop",
+   "title": "Sony PlayStation 5 Slim Console Digital Edition 825GB SSD $599",
+   "ts": "2026-12-18T11:00:32.960512+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20542569&sdfid=30&sdfib=1&lno=2&trd=https%20www%20amazon%20com%20gp%20product%20&pv=&au=&u3=Mj3e-Vd3M8HJRlu1gUapJgzbqfV_JgW2dYb7gwBHx1mQ5B6chfJxZhwbAetNLV4mgTW5bvFeCfU0JUJsXtkOiKPpNW5_aoZ5oi6tyitGzvWHdzOBik-QgDP57gudyqEtaA",
+   "price": 649.0,
+   "store": "Amazon",
+   "title": "1TB PlayStation 5 Console Disc Edition - $649 @ Amazon",
+   "ts": "2026-12-18T11:00:32.961135+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20539311&sdfid=30&sdfib=1&lno=3&trd=https%20www%20amazon%20com%20dp%20B0FRGTYS&pv=&au=&u3=Mk5Xr_kY5zvf7ZvYJEMDVMQb_TLbqiEa8sjIszRCb9oPihA6r9fnCd0k-4shqQNqZ0ECpckR6bsucyXJqepPFs0",
+   "price": 649.0,
+   "store": "Amazon",
+   "title": "Ps 5 1tb disc console $649",
+   "ts": "2026-12-18T11:00:32.961502+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20532003&sdfid=30&lno=4&trd=https%20direct%20playstat%20wbr%20ion%20co&pv=&au=&u3=M6u8F4exxsW3m8BSwAXpP7mSzv4l-8oSdoX31joF6g0qz4KgXkWR7OC3Hb1houGtObMuBD1KMNHLiNKNGv5gVMb5pfb03kkuCBW2LZKxw169Ba6cDzCdQVAd9HRZU3q6ifS-P2KALE6j6zjrYAU",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation®5 Digital Edition Console - 825 GB $599",
+   "ts": "2026-12-18T11:00:32.961705+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-18T11:00:32.962363+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-18T11:00:32.962493+00:00"
   }
  ],
  "price_limit": 500.0,
