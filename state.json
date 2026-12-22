@@ -16,7 +16,7 @@
    "last": ""
   }
  },
- "last_check": "2026-12-22T00:00:30.601092+00:00",
+ "last_check": "2026-12-22T00:15:42.106703+00:00",
  "last_heartbeat": "2026-12-21",
  "last_run": {
   "deals": 14,
@@ -26,38 +26,10 @@
    "PlayStation Direct": "ok",
    "Slickdeals": "ok"
   },
-  "ts": "2026-12-22T00:00:35.166032+00:00"
+  "ts": "2026-12-22T00:15:47.422791+00:00"
  },
  "notified": {},
  "observations": [
-  {
-   "link": "https://slickdeals.net/click?sdtid=20563617&sdfid=30&lno=1&trd=https%20www%20costco%20com%20product%20400&pv=&au=&u3=MqP_RRNrJJVOI8t9yWhKwntoSpupP1_TUOXVeQLyXxVTXikUNfep7P1t_Dm80XplJ9BOR6zhzpiRhybsbmjhYT9pUiXVzEhv2NeC1A",
-   "price": 699.99,
-   "store": "Costco",
-   "title": "PS5 Disc slim $699.99",
-   "ts": "2026-12-21T00:15:29.931983+00:00"
-  },
-  {
-   "link": "https://slickdeals.net/click?sdtid=20558208&sdfid=30&lno=1&trd=https%20www%20walmart%20com%20ip%201785230&pv=&au=&u3=MmG3WMcpDng3gnp2sYCY5paiNickZ_hg70PBmuFa6Jgf6A-LNEDhOx3E91tjjDGnpOZsYTE6h3UdUW-49H2vH33A6w",
-   "price": 599.0,
-   "store": "Walmart",
-   "title": "YMMV PS5 PlayStation Digital Console 825GB $599 Shipped from Walmart (zip code dependant, almost sold out)",
-   "ts": "2026-12-21T00:15:29.932404+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
-   "price": 649.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
-   "ts": "2026-12-21T00:15:29.934754+00:00"
-  },
-  {
-   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
-   "price": 599.0,
-   "store": "PlayStation Direct",
-   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
-   "ts": "2026-12-21T00:15:29.935006+00:00"
-  },
   {
    "link": "https://slickdeals.net/click?sdtid=20563617&sdfid=30&lno=1&trd=https%20www%20costco%20com%20product%20400&pv=&au=&u3=MgavTxBMpxRwcIbhb2BfLZU4-zNHw-rTJDvJ8dCE7KUMTbetTK7RUbREPdc9bSVtIdHeZ8S2GwxhTa_gBatdkSLYApHprohcAnpYKQ",
    "price": 699.99,
@@ -3144,6 +3116,41 @@
    "store": "PlayStation Direct",
    "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
    "ts": "2026-12-22T00:00:35.165877+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20563617&sdfid=30&lno=1&trd=https%20www%20costco%20com%20product%20400&pv=&au=&u3=Mk0RQG3MBLRb2RBDP30NSAbLmOXqmlnDTmkZzNavCrKsCAGM_-1saR1umOFao7iYV-Kg121zEPhdO0UFvI0vRgtzzX6rPABe8gtt1g",
+   "price": 699.99,
+   "store": "Costco",
+   "title": "PS5 Disc slim $699.99",
+   "ts": "2026-12-22T00:15:47.420743+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20561880&sdfid=30&sdfib=1&lno=4&trd=https%20www%20amazon%20com%20dp%20B0FRGMYJ&pv=&au=&u3=MtrLo-MGBMU4YSdBS3G8enYEfoEvKtYHfwUV_9h0fQk09XYOKov13SL0sgTDWSb1GA3cuckLSIyE2bcGuJqHFnY",
+   "price": 599.0,
+   "store": "Amazon",
+   "title": "PlayStation®5 Digital Edition PS5 New – 825GB",
+   "ts": "2026-12-22T00:15:47.421202+00:00"
+  },
+  {
+   "link": "https://slickdeals.net/click?sdtid=20558208&sdfid=30&lno=5&trd=https%20www%20walmart%20com%20ip%201785230&pv=&au=&u3=MopJ0_szTTwolZL5050Cupw_P0d-KtZiP27TFdrvQHmtcJW-kQMtoeRtIhKtprqtJNIJleOihAKZJAWXFo6uwgILpQ",
+   "price": 599.0,
+   "store": "Walmart",
+   "title": "YMMV PS5 PlayStation Digital Console 825GB $599 Shipped from Walmart (zip code dependant, almost sold out)",
+   "ts": "2026-12-22T00:15:47.421451+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-console-1-tb",
+   "price": 649.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Disc Edition 1 TB [stokta yok]",
+   "ts": "2026-12-22T00:15:47.422533+00:00"
+  },
+  {
+   "link": "https://direct.playstation.com/en-us/buy-consoles/playstation5-digital-edition-console-825-gb",
+   "price": 599.0,
+   "store": "PlayStation Direct",
+   "title": "PlayStation 5 Console (Slim) – Digital Edition 825 GB [stokta yok]",
+   "ts": "2026-12-22T00:15:47.422699+00:00"
   }
  ],
  "price_limit": 500.0,
